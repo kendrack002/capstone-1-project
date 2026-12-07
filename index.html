@@ -63,5 +63,80 @@
     });
 
     </script>
+
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+    * {
+        font-family: 'Poppins', sans-serif;
+    }
+</style>
+
+
+    <section id="section" class="bg-gradient-to-b px-3 sm:px-10 from-[#F5F7FF] via-[#fffbee] to-[#E6EFFF] pt-6 h-full">
+        <main class="flex-grow flex flex-col items-center max-w-7xl mx-auto w-full pb-12">
+            <button
+                class="mt-16 mb-6 flex items-center space-x-2 border border-black text-black text-xs rounded-full px-4 pr-1.5 py-1.5 hover:bg-indigo-50 transition"
+                type="button">
+                <span>
+                   AI powered Call intelligence
+                </span>
+                <span class="flex items-center justify-center size-6 p-1 rounded-full">
+                </span>
+            </button>
+            <h1 class="text-center text-gray-900 font-semibold text-3xl sm:text-4xl md:text-5xl max-w-2xl leading-tight">
+                Transform Your Calls Into Actionable Insights
+            </h1>
+            <p class="mt-4 text-center text-gray-600 max-w-md text-sm sm:text-base leading-relaxed">
+                Unlock the power of AI to analyze every customer conversation, identify opportunities,
+                 and boost your team's performance with real-time insights and automated coaching.
+            </p>
+            <div class="flex flex-col md:flex-row gap-10">
+                <button
+                    class="mt-8 bg-black text-white px-6 pr-2.5 py-2.5 rounded-full text-sm font-medium flex items-center space-x-2 hover:bg-indigo-700 transition"
+                    type="button">
+                    <span>
+                        Start Free Trial
+                    </span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.821 11.999h13.43m0 0-6.714-6.715m6.715 6.715-6.715 6.715" stroke="#fff"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+
+                <button
+                    class="mt-8 bg-white text-black px-6 pr-2.5 py-2.5 rounded-full text-sm font-medium flex items-center space-x-2 hover:bg-indigo-700 transition"
+                    type="button">
+                    <span>
+                        Watch Demo
+                    </span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4.821 11.999h13.43m0 0-6.714-6.715m6.715 6.715-6.715 6.715" stroke="#fff"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+            
+               
+        </main>
+    </section>
+<script>
+    const openMenu = document.getElementById('openMenu');
+    const closeMenu = document.getElementById('closeMenu');
+    const menu = document.getElementById('menu');
+    const section = document.getElementById('section');
+
+    openMenu.addEventListener('click', () => {
+        menu.classList.remove('max-md:w-0');
+        menu.classList.add('max-md:w-full');
+        section.classList.add('overflow-hidden');
+    });
+
+    closeMenu.addEventListener('click', () => {
+        menu.classList.remove('max-md:w-full');
+        menu.classList.add('max-md:w-0');
+        section.classList.remove('overflow-hidden');
+    });
+</script>
 </body>
 </html>
